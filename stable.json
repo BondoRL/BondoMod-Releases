@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.47",
-  "minimumVersion": "0.2.47",
+  "version": "0.2.48",
+  "minimumVersion": "0.2.48",
   "required": false,
-  "publishedAt": "2026-12-06T15:06:16.1666199Z",
-  "notes": "Redesigned F2 menu, live Customs and Gameplay controls, faster package preparation, and Quick Chat/launch fixes. Custom Decal tutorial included.\nColour Spawning is now free.",
-  "changelogNotes": "# BondoMod 0.2.47\n\n- Redesigned compact F2 menu with launcher accent colours and animated navigation.\n- Custom Ball and Custom Decal texture changes without restarting Rocket League, plus a Custom Decal tutorial.\n- Workshop Maps, live stadium colours, Rainbow, Instant Suite, extended camera settings and Custom Match UI.\n- Colour Spawning is now free.\n- Improved first-launch package preparation and automatic profile-picture recovery.\n- Fixed Custom Quick Chat toggling/deletion and OneDrive StatsAPI configuration.\n- Car has its own tab; retired plugin pages removed. Custom Banner remains in development.",
+  "publishedAt": "2026-12-06T16:13:29.7067647Z",
+  "notes": "Hotfix: repaired fresh-install Rocket League launch and packaged custom texture paths. Improved installer error handling.",
+  "changelogNotes": "# BondoMod 0.2.48\n\n- Fixed Rocket League launch failing on fresh installations while preparing default decal resources.\n- Fixed installed Custom Ball and Custom Decal Python tool paths.\n- Installer now distinguishes Windows security blocks and local file errors from network failures, without repeated full downloads.",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.47/bondo-mod-0.2.47-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.47-x64.nsis.7z",
-    "size": 1091739453,
-    "sha256": "fb1cd7fd6897e44f3e14e80a3a3c1559b2351c58f5f51738e9c1907c671772b1"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.48/bondo-mod-0.2.48-x64.nsis.7z",
+    "fileName": "bondo-mod-0.2.48-x64.nsis.7z",
+    "size": 1091789787,
+    "sha256": "437db47eccf84c2706565cd6c5890354724977f2cbc7af14fc3e6e947dc84015"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.47/BondoMod-Installer-Smart.exe",
-    "fileName": "BondoMod-Installer-Smart.exe",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.48/BondoMod-Installer.exe",
+    "fileName": "BondoMod-Installer.exe",
     "size": 92672,
-    "sha256": "a1c69502a5289deaa4610dbb014721098fa471b5d73bf74bf76977037ce6739a"
+    "sha256": "a00094a52ef595a6b7bdee39f6fa0cbfad3046dd3b365d84b861ea4a46922b21"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.47/BondoMod-Setup-0.2.47.exe",
-    "fileName": "BondoMod-Setup-0.2.47.exe",
-    "size": 5338144,
-    "sha256": "53e62ea8e3a40a0543c4ab7774b4bdd114c030b6f05f92d215fc042509208031"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.48/BondoMod-Setup-0.2.48.exe",
+    "fileName": "BondoMod-Setup-0.2.48.exe",
+    "size": 5338154,
+    "sha256": "b88709b046dce37690243a25dc6de1ed7e2635d988f71226ffa3a447fa715953"
   },
-  "signature": "M4uhuRSUx4eL0R0zHe8UTbIaZT/tdFp7l8pDNcnmEcFFHYCnooPaZ1EcFbCYKkZ819pGF9c1yH91jyt9ESWiCQ=="
+  "signature": "ccvWgK++HXypvQtYWEM8/F/hCouUhZn/8DBRkhhleO34FwwMWzLLpF8icNIza5xf4nwlaaS4YE3vZ9zDY+IyBA=="
 }
