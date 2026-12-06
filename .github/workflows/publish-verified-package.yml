@@ -24,7 +24,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import os,urllib.request,time,hashlib,concurrent.futures
-          size=int(os.environ['SIZE']);block=8*1024*1024;name='bondo-mod-0.2.47-x64.nsis.7z'
+          size=int(os.environ['SIZE']);block=8*1024*1024;name='bondo-mod-0.2.48-x64.nsis.7z'
           with open(name,'wb') as f:f.truncate(size)
           def part(start):
             end=min(size-1,start+block-1)
@@ -50,4 +50,4 @@ jobs:
       - name: Upload to existing draft
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload v0.2.47 bondo-mod-0.2.47-x64.nsis.7z --repo BondoRL/BondoMod-Releases --clobber
+        run: gh release upload v0.2.48 bondo-mod-0.2.48-x64.nsis.7z --repo BondoRL/BondoMod-Releases --clobber
