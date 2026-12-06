@@ -1,0 +1,53 @@
+name: Publish verified release package
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Temporary source for this verified binary only
+        required: true
+      sha256:
+        required: true
+      size:
+        required: true
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Fetch resumable parts and verify exact binary
+        env:
+          SOURCE: ${{ inputs.source }}
+          EXPECTED: ${{ inputs.sha256 }}
+          SIZE: ${{ inputs.size }}
+        run: |
+          python3 - <<'PY'
+          import os,urllib.request,time,hashlib,concurrent.futures
+          size=int(os.environ['SIZE']);block=8*1024*1024;name='bondo-mod-0.2.47-x64.nsis.7z'
+          with open(name,'wb') as f:f.truncate(size)
+          def part(start):
+            end=min(size-1,start+block-1)
+            for attempt in range(30):
+              try:
+                req=urllib.request.Request(os.environ['SOURCE'],headers={'Range':f'bytes={start}-{end}'})
+                with urllib.request.urlopen(req,timeout=45) as r:
+                  if r.status!=206:raise RuntimeError('Range was not honored')
+                  data=r.read()
+                if len(data)!=end-start+1:raise RuntimeError('Truncated part')
+                with open(name,'r+b') as f:f.seek(start);f.write(data)
+                print(f'Completed {start//block+1}/{(size+block-1)//block}',flush=True);return
+              except Exception:
+                if attempt==29:raise
+                time.sleep(2)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:list(pool.map(part,range(0,size,block)))
+          h=hashlib.sha256()
+          with open(name,'rb') as f:
+            for chunk in iter(lambda:f.read(1024*1024),b''):h.update(chunk)
+          assert h.hexdigest()==os.environ['EXPECTED'].lower(),'Package checksum mismatch'
+          print('Exact binary checksum verified')
+          PY
+      - name: Upload to existing draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload v0.2.47 bondo-mod-0.2.47-x64.nsis.7z --repo BondoRL/BondoMod-Releases --clobber
