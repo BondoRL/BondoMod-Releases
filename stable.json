@@ -14,10 +14,10 @@
     "sha256": "fb1cd7fd6897e44f3e14e80a3a3c1559b2351c58f5f51738e9c1907c671772b1"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.47/BondoMod-Installer.exe",
-    "fileName": "BondoMod-Installer.exe",
-    "size": 87552,
-    "sha256": "708aa3dfd7fde844ad78e7b3098f9b42ee5f14605927d9bd8418b0a911aebda5"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.47/BondoMod-Installer-Smart.exe",
+    "fileName": "BondoMod-Installer-Smart.exe",
+    "size": 92672,
+    "sha256": "a1c69502a5289deaa4610dbb014721098fa471b5d73bf74bf76977037ce6739a"
   },
   "setup": {
     "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.47/BondoMod-Setup-0.2.47.exe",
@@ -25,5 +25,5 @@
     "size": 5338144,
     "sha256": "53e62ea8e3a40a0543c4ab7774b4bdd114c030b6f05f92d215fc042509208031"
   },
-  "signature": "aGNeSEVgohBw6PKofPZWjEFBd9SKQNIvl587rfvmIGGsVMdI4kHqv+twrQcPB3vLGqxyssnczrbUm5RHkJ0BCg=="
+  "signature": "M4uhuRSUx4eL0R0zHe8UTbIaZT/tdFp7l8pDNcnmEcFFHYCnooPaZ1EcFbCYKkZ819pGF9c1yH91jyt9ESWiCQ=="
 }
