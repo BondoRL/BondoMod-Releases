@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.48",
-  "minimumVersion": "0.2.48",
+  "version": "0.2.49",
+  "minimumVersion": "0.2.49",
   "required": false,
-  "publishedAt": "2026-12-06T16:13:29.7067647Z",
-  "notes": "Hotfix: repaired fresh-install Rocket League launch and packaged custom texture paths. Improved installer error handling.",
-  "changelogNotes": "# BondoMod 0.2.48\n\n- Fixed Rocket League launch failing on fresh installations while preparing default decal resources.\n- Fixed installed Custom Ball and Custom Decal Python tool paths.\n- Installer now distinguishes Windows security blocks and local file errors from network failures, without repeated full downloads.",
+  "publishedAt": "2026-12-11T21:14:42.156Z",
+  "notes": "Christmas launcher and F2 design, persistent preset colours, improved silent preset imports, live profile controls, theme-aware settings buttons and automatic error diagnostics. Rocket League UI defaults to Normal UI after the update.",
+  "changelogNotes": "# BondoMod 0.2.49\r\n\r\n- Christmas design for the launcher and F2 menu, with a shared switch in Settings → Design. Lights and stars appear on Home only.\r\n- Imported preset colours now persist across game restarts. Missing preset items are collected and delivered in one silent batch.\r\n- Improved preset confirmation, localized paint matching and recovery after failed imports.\r\n- Live profile picture, banner and name controls, plus fixes for F2 focus and in-game chat.\r\n- Settings actions follow the selected theme colour.\r\n- Automatic diagnostics retain the preceding five minutes of BondoMod/game events, send detected failures and retry when connectivity returns. Desktop recordings and unrelated app content are excluded.\r\n- BondoMod UI in Rocket League resets to Normal UI once after this update; users can opt in again.\r\n- App activity reporting supports separate active-app and active-game counts in the website admin dashboard.",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.48/bondo-mod-0.2.48-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.48-x64.nsis.7z",
-    "size": 1091789787,
-    "sha256": "437db47eccf84c2706565cd6c5890354724977f2cbc7af14fc3e6e947dc84015"
+    "fileName": "bondo-mod-0.2.49-x64.nsis.7z",
+    "size": 1371814109,
+    "sha256": "6225b42a919a1a2a0d6688f1d1cd5d84753446643e93f9a43aa2d7e94515da47",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.49/bondo-mod-0.2.49-x64.nsis.7z"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.48/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
     "size": 92672,
-    "sha256": "a00094a52ef595a6b7bdee39f6fa0cbfad3046dd3b365d84b861ea4a46922b21"
+    "sha256": "a00094a52ef595a6b7bdee39f6fa0cbfad3046dd3b365d84b861ea4a46922b21",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.49/BondoMod-Installer.exe"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.48/BondoMod-Setup-0.2.48.exe",
-    "fileName": "BondoMod-Setup-0.2.48.exe",
-    "size": 5338154,
-    "sha256": "b88709b046dce37690243a25dc6de1ed7e2635d988f71226ffa3a447fa715953"
+    "fileName": "BondoMod-Setup-0.2.49.exe",
+    "size": 5340194,
+    "sha256": "5117874943ad6d025d06f3b50b09c3e761d5786403cc9afb305ce0158e8b3252",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.49/BondoMod-Setup-0.2.49.exe"
   },
-  "signature": "ccvWgK++HXypvQtYWEM8/F/hCouUhZn/8DBRkhhleO34FwwMWzLLpF8icNIza5xf4nwlaaS4YE3vZ9zDY+IyBA=="
+  "signature": "u3sbU4Na3VggjTDvjr6cEcpNjSXoDyfMDTv+Iz2pLVy0W2zR35DjlyCuERUsyBS2rHvsYewRA9dWHDuNKrw9BQ=="
 }
