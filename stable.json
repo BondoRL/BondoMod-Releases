@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.49",
-  "minimumVersion": "0.2.49",
+  "version": "0.2.50",
+  "minimumVersion": "0.2.50",
   "required": false,
-  "publishedAt": "2026-12-11T21:14:42.156Z",
-  "notes": "Christmas launcher and F2 design, persistent preset colours, improved silent preset imports, live profile controls, theme-aware settings buttons and automatic error diagnostics. Rocket League UI defaults to Normal UI after the update.",
-  "changelogNotes": "# BondoMod 0.2.49\r\n\r\n- Christmas design for the launcher and F2 menu, with a shared switch in Settings → Design. Lights and stars appear on Home only.\r\n- Imported preset colours now persist across game restarts. Missing preset items are collected and delivered in one silent batch.\r\n- Improved preset confirmation, localized paint matching and recovery after failed imports.\r\n- Live profile picture, banner and name controls, plus fixes for F2 focus and in-game chat.\r\n- Settings actions follow the selected theme colour.\r\n- Automatic diagnostics retain the preceding five minutes of BondoMod/game events, send detected failures and retry when connectivity returns. Desktop recordings and unrelated app content are excluded.\r\n- BondoMod UI in Rocket League resets to Normal UI once after this update; users can opt in again.\r\n- App activity reporting supports separate active-app and active-game counts in the website admin dashboard.",
+  "publishedAt": "2026-12-12T16:38:29.438Z",
+  "notes": "Publishes the last prepared test snapshot t95 as BondoMod 0.2.50, including its launcher, F2 menu, profile, banner, map design and preset controls. Live in-game behavior has not been fully confirmed.",
+  "changelogNotes": "# BondoMod 0.2.50\n\nThis release publishes the last prepared test snapshot, **t95**, as **BondoMod 0.2.50**.\n\n- Includes the t95 launcher, F2 menu, live profile controls, banner controls, map design controls and preset import behavior.\n- Preserves the runtime host and application resources from t95.\n- Provides the Windows x64 application package, versioned setup and reusable BondoMod installer.\n\nThe packaged application startup, bundled tools, preset import transactions and installer self-test were checked. Live behavior inside Rocket League has not been fully confirmed. Features marked as unavailable or in development retain their t95 status.\n",
   "artifact": {
-    "fileName": "bondo-mod-0.2.49-x64.nsis.7z",
-    "size": 1371814109,
-    "sha256": "6225b42a919a1a2a0d6688f1d1cd5d84753446643e93f9a43aa2d7e94515da47",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.49/bondo-mod-0.2.49-x64.nsis.7z"
+    "fileName": "bondo-mod-0.2.50-x64.nsis.7z",
+    "size": 1294678949,
+    "sha256": "9523ad7fbdeed78364fce17e05f47f359d2eede97c911399cddd05e53547a85d",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.50/bondo-mod-0.2.50-x64.nsis.7z"
   },
   "installer": {
     "fileName": "BondoMod-Installer.exe",
     "size": 92672,
     "sha256": "a00094a52ef595a6b7bdee39f6fa0cbfad3046dd3b365d84b861ea4a46922b21",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.49/BondoMod-Installer.exe"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.50/BondoMod-Installer.exe"
   },
   "setup": {
-    "fileName": "BondoMod-Setup-0.2.49.exe",
-    "size": 5340194,
-    "sha256": "5117874943ad6d025d06f3b50b09c3e761d5786403cc9afb305ce0158e8b3252",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.49/BondoMod-Setup-0.2.49.exe"
+    "fileName": "BondoMod-Setup-0.2.50.exe",
+    "size": 5340225,
+    "sha256": "e3cd315f271e0ae468a8b6fb68e2f9f4c8efc95054d2f11356a20685e4f5669c",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.50/BondoMod-Setup-0.2.50.exe"
   },
-  "signature": "u3sbU4Na3VggjTDvjr6cEcpNjSXoDyfMDTv+Iz2pLVy0W2zR35DjlyCuERUsyBS2rHvsYewRA9dWHDuNKrw9BQ=="
+  "signature": "NYULS68Hw15ia7a/BTcHuKL4ZVe3s0dhuNqdFehnzIeJq+zp/LDImXvNPPdty/A2whCHJSESyc/2npPZ0ZrsBw=="
 }
