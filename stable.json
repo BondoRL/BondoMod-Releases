@@ -5,8 +5,8 @@
   "minimumVersion": "0.2.50",
   "required": false,
   "publishedAt": "2026-12-12T16:38:29.438Z",
-  "notes": "Publishes the last prepared test snapshot t95 as BondoMod 0.2.50, including its launcher, F2 menu, profile, banner, map design and preset controls. Live in-game behavior has not been fully confirmed.",
-  "changelogNotes": "# BondoMod 0.2.50\n\nThis release publishes the last prepared test snapshot, **t95**, as **BondoMod 0.2.50**.\n\n- Includes the t95 launcher, F2 menu, live profile controls, banner controls, map design controls and preset import behavior.\n- Preserves the runtime host and application resources from t95.\n- Provides the Windows x64 application package, versioned setup and reusable BondoMod installer.\n\nThe packaged application startup, bundled tools, preset import transactions and installer self-test were checked. Live behavior inside Rocket League has not been fully confirmed. Features marked as unavailable or in development retain their t95 status.\n",
+  "notes": "New Map Designing, Sky Colour and Rainbow (Plus), custom sky pictures and loading screens, spectator and stand controls, Full Map Merging (Plus), local Fake Ban popup, stability improvements and expanded diagnostics.",
+  "changelogNotes": "- Added Map Designing, bringing stadium colours and arena appearance controls together in one place.\n- Added Sky Colour with custom colours and Rainbow mode (Plus), alongside custom sky pictures.\n- Added custom loading screens with your own images and automatic full-screen fitting.\n- Added Remove Spectators & Flags and Remove Stands, with linked controls and restoration when disabled.\n- Added Full Map Merging (Plus) with selectable arena scenery. Half Map remains in development.\n- Added Spawn Fake Ban with editable message and button text, using Rocket League's native popup. The simulation is local and does not change your account status.\n- Improved profile pictures, banner and texture restoration, overlays, Workshop Maps, menu backgrounds, reconnection handling and update timeouts.\n- Expanded automatic diagnostics with clearer error sources, missing preset items, timing details and the last loaded game scene.",
   "artifact": {
     "fileName": "bondo-mod-0.2.50-x64.nsis.7z",
     "size": 1294678949,
@@ -25,5 +25,5 @@
     "sha256": "e3cd315f271e0ae468a8b6fb68e2f9f4c8efc95054d2f11356a20685e4f5669c",
     "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.50/BondoMod-Setup-0.2.50.exe"
   },
-  "signature": "NYULS68Hw15ia7a/BTcHuKL4ZVe3s0dhuNqdFehnzIeJq+zp/LDImXvNPPdty/A2whCHJSESyc/2npPZ0ZrsBw=="
+  "signature": "l++2dU52eF+Nhm5u3QNt2vTyXVwQxbeUzZPEQDXd+qXI+15qUkh2WKDMSj6rgzlW3iaBi4+NMSjyuokBqXu+AA=="
 }
