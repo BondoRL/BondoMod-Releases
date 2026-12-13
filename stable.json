@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.50",
-  "minimumVersion": "0.2.50",
+  "version": "0.2.51",
+  "minimumVersion": "0.2.51",
   "required": false,
-  "publishedAt": "2026-12-12T16:38:29.438Z",
-  "notes": "New Map Designing, Sky Colour and Rainbow (Plus), custom sky pictures and loading screens, spectator and stand controls, Full Map Merging (Plus), local Fake Ban popup, stability improvements and expanded diagnostics.",
-  "changelogNotes": "- Added Map Designing, bringing stadium colours and arena appearance controls together in one place.\n- Added Sky Colour with custom colours and Rainbow mode (Plus), alongside custom sky pictures.\n- Added custom loading screens with your own images and automatic full-screen fitting.\n- Added Remove Spectators & Flags and Remove Stands, with linked controls and restoration when disabled.\n- Added Full Map Merging (Plus) with selectable arena scenery. Half Map remains in development.\n- Added Spawn Fake Ban with editable message and button text, using Rocket League's native popup. The simulation is local and does not change your account status.\n- Improved profile pictures, banner and texture restoration, overlays, Workshop Maps, menu backgrounds, reconnection handling and update timeouts.\n- Expanded automatic diagnostics with clearer error sources, missing preset items, timing details and the last loaded game scene.",
+  "publishedAt": "2026-12-13T00:17:01.923Z",
+  "notes": "- Fixed sign-in recovery, first-launch setup and welcome progress.\n- Improved profile-picture, title, Name Changer and garage-cache preparation.\n- Improved menu background and Workshop Maps connection handling and diagnostics.\n- Added synced usage time, Member Since, Arabic and more translations.",
+  "changelogNotes": "# BondoMod 0.2.51\n\n- Sign-in links can be copied, reopened in the browser or cancelled. Unresponsive browser requests no longer block sign-in.\n- First launch restores saved welcome progress after checking for updates. Select and confirm Steam or Epic Games before the welcome screen appears.\n- Missing profile-picture files no longer block vehicle preparation. Corrected the title fallback for the newer profile-picture template.\n- Incomplete Name Changer settings no longer activate automatically or block startup.\n- Corrected cache input paths for the garage movie and preview images.\n- Menu Background keeps selections made before the game connects and reapplies them when the connection is ready.\n- Workshop Maps waits for the game connection before sending Play commands.\n- Discord retries failed game-start-time queries less frequently.\n- Reduced duplicate timeout reports, retried incomplete crash files and improved diagnostic context.\n- Added account-synced usage time with an option to import existing local time, Member Since, Arabic and additional translations.\n\nSome game crashes and connection interruptions remain under investigation. A complete live-game validation has not yet been performed.",
   "artifact": {
-    "fileName": "bondo-mod-0.2.50-x64.nsis.7z",
-    "size": 1294678949,
-    "sha256": "9523ad7fbdeed78364fce17e05f47f359d2eede97c911399cddd05e53547a85d",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.50/bondo-mod-0.2.50-x64.nsis.7z"
+    "fileName": "bondo-mod-0.2.51-x64.nsis.7z",
+    "size": 1318720178,
+    "sha256": "a6cdc1e186d57d0a3a0aede7c5f8e246e8e4cda01b8071ac8e2369ee1f645b1e",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.51/bondo-mod-0.2.51-x64.nsis.7z"
   },
   "installer": {
     "fileName": "BondoMod-Installer.exe",
     "size": 92672,
-    "sha256": "a00094a52ef595a6b7bdee39f6fa0cbfad3046dd3b365d84b861ea4a46922b21",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.50/BondoMod-Installer.exe"
+    "sha256": "8d0e5d779271d720cc44fd96188e51c73f6c1ad21148e3b3e4ee75616fdd7fe6",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.51/BondoMod-Installer.exe"
   },
   "setup": {
-    "fileName": "BondoMod-Setup-0.2.50.exe",
-    "size": 5340225,
-    "sha256": "e3cd315f271e0ae468a8b6fb68e2f9f4c8efc95054d2f11356a20685e4f5669c",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.50/BondoMod-Setup-0.2.50.exe"
+    "fileName": "BondoMod-Setup-0.2.51.exe",
+    "size": 5340142,
+    "sha256": "8204ffb907e5efd5aa32211ed429490634756b5828a6f8e57efa575abf980aa4",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.51/BondoMod-Setup-0.2.51.exe"
   },
-  "signature": "l++2dU52eF+Nhm5u3QNt2vTyXVwQxbeUzZPEQDXd+qXI+15qUkh2WKDMSj6rgzlW3iaBi4+NMSjyuokBqXu+AA=="
+  "signature": "yjicfdXZ72Oh0wRALOeO59KyHjp1wCklwQVvbwW8a77ktfhAxidTmV0mUVdUoCvycgkhBhF3buBVPZXtj+meAw=="
 }
