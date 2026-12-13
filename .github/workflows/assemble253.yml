@@ -1,0 +1,24 @@
+name: Assemble verified release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v0.2.53 -R BondoRL/BondoMod-Releases -p 'transfer253-*'
+          python3 - <<'PY'
+          import pathlib,hashlib
+          parts=sorted(pathlib.Path('.').glob('transfer253-*'))
+          assert len(parts)==158
+          with open('bondo-mod-0.2.53-x64.nsis.7z','wb') as out:
+            for p in parts:out.write(p.read_bytes())
+          data=pathlib.Path('bondo-mod-0.2.53-x64.nsis.7z').read_bytes()
+          assert len(data)==1318586026
+          assert hashlib.sha256(data).hexdigest()=='c2faaa72d2527fbc440a03c5db663dd0d870f59137c00948daf38c654544ff20'
+          PY
+          gh release upload v0.2.53 bondo-mod-0.2.53-x64.nsis.7z -R BondoRL/BondoMod-Releases
