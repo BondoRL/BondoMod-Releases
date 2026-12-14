@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.53",
-  "minimumVersion": "0.2.53",
+  "version": "0.2.54",
+  "minimumVersion": "0.2.54",
   "required": false,
-  "publishedAt": "2026-12-14T17:33:50.3875081Z",
-  "notes": "- Several bug fixes.",
-  "changelogNotes": "- Several bug fixes.",
+  "publishedAt": "2026-12-14T19:24:06.7829789Z",
+  "notes": "Fixed Player ID Epic Launcher",
+  "changelogNotes": "Fixed Player ID Epic Launcher",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.53/bondo-mod-0.2.53-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.53-x64.nsis.7z",
-    "size": 1375443883,
-    "sha256": "7aaa2929800cb74a2b1264de611768ed9f80f0759a478dbaaaca6de51126c74e"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.54/bondo-mod-0.2.54-x64.nsis.7z",
+    "fileName": "bondo-mod-0.2.54-x64.nsis.7z",
+    "size": 1375550029,
+    "sha256": "54c5fc909a3da1df46c8601359cd74d0b1b05f709809560e0319a4304eca6041"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.53/BondoMod-Installer.exe",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.54/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
     "size": 92672,
-    "sha256": "801192fa81ae3ed5e7c55844a77fd5d13e21bd5bbbc1829f8663f4a0112dc5c0"
+    "sha256": "b764d95fa555b6fd28e3d4afa27318bcf6e9bf181ea1f6742713fc2673888edf"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.53/BondoMod-Setup-0.2.53.exe",
-    "fileName": "BondoMod-Setup-0.2.53.exe",
-    "size": 5340121,
-    "sha256": "5c4d884213ea6af392eb81158b9c0583a9f977f9912ce0c7ea36b2bf77154ae2"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.54/BondoMod-Setup-0.2.54.exe",
+    "fileName": "BondoMod-Setup-0.2.54.exe",
+    "size": 5340225,
+    "sha256": "ac26840f044b2cbfa187e92e79ac9ca10cfca2c2e417a41e76cd74569dd5f75f"
   },
-  "signature": "zQx/WGz5gvSgk+wu39MKjj+SgW8b8IfGbnfg+pUU78BAqXJNnd0/y1+W+hV2KDt5ghLzKTV6+gue5/C5QnHuCA=="
+  "signature": "RK1zLO+rRfLTdPJeota3KYK6fqJmthpru5mOB0YX2ZHruBf3fCtmmYg75GjAXnEH2IMbZzJTiTjdv0YcVjFwAA=="
 }
