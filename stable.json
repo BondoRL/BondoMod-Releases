@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.52",
-  "minimumVersion": "0.2.52",
+  "version": "0.2.53",
+  "minimumVersion": "0.2.53",
   "required": false,
-  "publishedAt": "2026-12-13T17:16:50.6339109Z",
+  "publishedAt": "2026-12-14T17:33:50.3875081Z",
   "notes": "- Several bug fixes.",
   "changelogNotes": "- Several bug fixes.",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.52/bondo-mod-0.2.52-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.52-x64.nsis.7z",
-    "size": 1318544603,
-    "sha256": "41ddda503a0a2e44bf54e22d5741133143c2782c8fc91d705f82eeb111e6447d"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.53/bondo-mod-0.2.53-x64.nsis.7z",
+    "fileName": "bondo-mod-0.2.53-x64.nsis.7z",
+    "size": 1375443883,
+    "sha256": "7aaa2929800cb74a2b1264de611768ed9f80f0759a478dbaaaca6de51126c74e"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.52/BondoMod-Installer.exe",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.53/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
     "size": 92672,
-    "sha256": "1eb37409deb896c19e7d08c4c4ef74bc71c9b12d873ffe7a2c2694742370d198"
+    "sha256": "801192fa81ae3ed5e7c55844a77fd5d13e21bd5bbbc1829f8663f4a0112dc5c0"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.52/BondoMod-Setup-0.2.52.exe",
-    "fileName": "BondoMod-Setup-0.2.52.exe",
-    "size": 5340127,
-    "sha256": "c61568698d3c93bbbce906ae11e5681a6768da28b0bcfd9e61889f42b06557f0"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.53/BondoMod-Setup-0.2.53.exe",
+    "fileName": "BondoMod-Setup-0.2.53.exe",
+    "size": 5340121,
+    "sha256": "5c4d884213ea6af392eb81158b9c0583a9f977f9912ce0c7ea36b2bf77154ae2"
   },
-  "signature": "ZRBjvsmAqKdh7INFNas8LVLhSvDK3xhaADXEjTKYclNFUsD4bylYd1RbDZ+NpdwO6zKpoSm62C7bsQOAJFLNBw=="
+  "signature": "zQx/WGz5gvSgk+wu39MKjj+SgW8b8IfGbnfg+pUU78BAqXJNnd0/y1+W+hV2KDt5ghLzKTV6+gue5/C5QnHuCA=="
 }
