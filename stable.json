@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.54",
-  "minimumVersion": "0.2.54",
+  "version": "0.2.55",
+  "minimumVersion": "0.2.55",
   "required": false,
-  "publishedAt": "2026-12-14T19:24:06.7829789Z",
-  "notes": "Fixed Player ID Epic Launcher",
-  "changelogNotes": "Fixed Player ID Epic Launcher",
+  "publishedAt": "2026-12-16T14:20:39.1544784Z",
+  "notes": "- Several bug fixes.",
+  "changelogNotes": "- Added recovery for missing or damaged game packages on supported Epic builds, even on first launch.\n- Improved feature startup when UI or title preparation fails.\n- Adjusted scoreboard profile picture sizing and Quick Chat timing.\n- Added a local fallback for the simulated ban popup.\n- Improved diagnostics to keep the first failure linked to its follow-up errors.",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.54/bondo-mod-0.2.54-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.54-x64.nsis.7z",
-    "size": 1375550029,
-    "sha256": "54c5fc909a3da1df46c8601359cd74d0b1b05f709809560e0319a4304eca6041"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.55/bondo-mod-0.2.55-x64.nsis.7z",
+    "fileName": "bondo-mod-0.2.55-x64.nsis.7z",
+    "size": 1526751730,
+    "sha256": "7bbae9de41baea1a8b602619ffdd70ce6567776aac4ff0e466396439e067df02"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.54/BondoMod-Installer.exe",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.55/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
     "size": 92672,
-    "sha256": "b764d95fa555b6fd28e3d4afa27318bcf6e9bf181ea1f6742713fc2673888edf"
+    "sha256": "f97d84aed072468f595b90f9fa1c164386ba290a4a1fa5faacde261aae0c8222"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.54/BondoMod-Setup-0.2.54.exe",
-    "fileName": "BondoMod-Setup-0.2.54.exe",
-    "size": 5340225,
-    "sha256": "ac26840f044b2cbfa187e92e79ac9ca10cfca2c2e417a41e76cd74569dd5f75f"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.55/BondoMod-Setup-0.2.55.exe",
+    "fileName": "BondoMod-Setup-0.2.55.exe",
+    "size": 5340169,
+    "sha256": "1c9859f95c9650638b6a2af682369a8a8ffd745bc3a3760845887995481be4aa"
   },
-  "signature": "RK1zLO+rRfLTdPJeota3KYK6fqJmthpru5mOB0YX2ZHruBf3fCtmmYg75GjAXnEH2IMbZzJTiTjdv0YcVjFwAA=="
+  "signature": "5Jph5PSIKy/pwPL/+t5ZlqrGFyjxhlPIBol/91rHEDsUu3dq5jCkNUhvwUz2rv3TTXUp86ifIBqW6E3uLKT4DA=="
 }
