@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.58",
-  "minimumVersion": "0.2.58",
+  "version": "0.2.59",
+  "minimumVersion": "0.2.59",
   "required": false,
-  "publishedAt": "2026-12-18T15:40:11.6990545Z",
-  "notes": "Fixed Windows file permissions after updating so BondoMod can reopen from its desktop shortcut.\nRestored Map Designing commands for standard and Coloured Alpha Boost sessions.",
-  "changelogNotes": "Fixed Windows file permissions after updating so BondoMod can reopen from its desktop shortcut.\nRestored Map Designing commands for standard and Coloured Alpha Boost sessions.",
+  "publishedAt": "2026-12-19T13:33:26.2105808Z",
+  "notes": "- Fixed matchmaking failures caused by a TAGame package version mismatch.\n- Restored the Challenges panel in the main menu.",
+  "changelogNotes": "- Fixed matchmaking failures caused by a TAGame package version mismatch.\n- Restored the Challenges panel in the main menu.",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.58/bondo-mod-0.2.58-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.58-x64.nsis.7z",
-    "size": 1766978911,
-    "sha256": "2e05f65c6ba620b8f5da95dbf45ad9fbe369d2ddc5162123b5527c1939310e72"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.59/bondo-mod-0.2.59-x64.nsis.7z",
+    "fileName": "bondo-mod-0.2.59-x64.nsis.7z",
+    "size": 1749310531,
+    "sha256": "ddd533fab2b0181ae355c3e306f61045560b5d1749fc5ab7776562160aed0cb6"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.58/BondoMod-Installer.exe",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.59/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
-    "size": 92672,
-    "sha256": "c05159c78e601ecc704a455184e027d8a6a66de44674c4d3e371ec9da25e4ec6"
+    "size": 117760,
+    "sha256": "3931b7f354820a441736fb56e0a22c748841c803a378809044e58f9342f46003"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.58/BondoMod-Setup-0.2.58.exe",
-    "fileName": "BondoMod-Setup-0.2.58.exe",
-    "size": 5340191,
-    "sha256": "e4e4b93ace9b4e17eec4bb581547341366a60b1b270bdd2280ccd7cfbd8d4cb6"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.59/BondoMod-Setup-0.2.59.exe",
+    "fileName": "BondoMod-Setup-0.2.59.exe",
+    "size": 5340177,
+    "sha256": "01d4a4b958f740fe956af88ae9d02adf340a3616cb9c324d556d9aa7871b3411"
   },
-  "signature": "sRu/UUAHKxzwyilPNMGjLsA3rQtFZPVHkIIF8+sqD7le6ZV7jY/oYBYgrGBKrlflTA3HPbVPNnlg/dyO9z65Bw=="
+  "signature": "AuZ76nf6mk7JbeeU01USfGSFn84O8q+zh3Agc380BCyyBb8brnmVg9NDfumO9rSopKXXO41/Iv0HBgeyXfHJCQ=="
 }
