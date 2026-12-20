@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.60",
-  "minimumVersion": "0.2.60",
+  "version": "0.2.61",
+  "minimumVersion": "0.2.61",
   "required": false,
-  "publishedAt": "2026-12-19T17:40:47.9932316Z",
-  "notes": "# BondoMod 0.2.60\n\n- Install standalone plugins from ZIP files. Ultimate Editor is available separately on the website.\n- Customize the boost meter and use the updated keyboard and mouse overlay.\n- Improved tracker name matching, missing item previews and Workshop error messages.\n- Reduced repeated replay diagnostics and excluded Spotify output.",
-  "changelogNotes": "# BondoMod 0.2.60\n\n- Install standalone plugins from ZIP files. Ultimate Editor is available separately on the website.\n- Customize the boost meter and use the updated keyboard and mouse overlay.\n- Improved tracker name matching, missing item previews and Workshop error messages.\n- Reduced repeated replay diagnostics and excluded Spotify output.",
+  "publishedAt": "2026-12-20T11:04:34.6616099Z",
+  "notes": "# BondoMod 0.2.61\n\n- Improved local loadout recognition and item reset diagnostics.\n- Removed Instant Suite and the remaining Force Map components.\n- Allowed more time for game detection on busy systems.",
+  "changelogNotes": "# BondoMod 0.2.61\n\n- Improved local loadout recognition and item reset diagnostics.\n- Removed Instant Suite and the remaining Force Map components.\n- Allowed more time for game detection on busy systems.",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.60/bondo-mod-0.2.60-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.60-x64.nsis.7z",
-    "size": 1751784580,
-    "sha256": "590e3f70f9b48523095cb08da922bac99ecec9c680056dbf20a3a9236a2edf5b"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.61/bondo-mod-0.2.61-x64.nsis.7z",
+    "fileName": "bondo-mod-0.2.61-x64.nsis.7z",
+    "size": 1761262577,
+    "sha256": "5a7221edf3e76bc74f01e24c4f782bba5ac07490d9884d29224319f4151cbbfb"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.60/BondoMod-Installer.exe",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.61/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
     "size": 117760,
-    "sha256": "5713b93b3edf175cf809a6d82efed1ca06ae909e20c795324469d9010053a72b"
+    "sha256": "d4aff0ca266eb2813239d4dd64e66d270c3b58d71613a8be19b6a78abe8a7ad7"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.60/BondoMod-Setup-0.2.60.exe",
-    "fileName": "BondoMod-Setup-0.2.60.exe",
-    "size": 5340139,
-    "sha256": "9b34614caf2a6a000d5a891d4a237fd653da35033b55671df64918d0ccf77125"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.61/BondoMod-Setup-0.2.61.exe",
+    "fileName": "BondoMod-Setup-0.2.61.exe",
+    "size": 5340151,
+    "sha256": "55a215b1e1da8d456ebee77a113dad35fa33dcef30bf04703624d89678b7c69e"
   },
-  "signature": "YnZ9ogIgPGtZFFuxZidURziL/e0FqpsAoYwwP6xsHBbUVftPdV3ce544lZeoU+jnNGavEkE3GnkOb1cbVnGhAQ=="
+  "signature": "AA058TdcSbHE8AuprrYPVY6GarJ9F58OyZFkcJWvBUSDNi9qg01ZL3yEOTe7S0vwf82OGWX6soB5tNVvOfy2CQ=="
 }
