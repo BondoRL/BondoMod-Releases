@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.61",
-  "minimumVersion": "0.2.61",
+  "version": "0.2.62",
+  "minimumVersion": "0.2.62",
   "required": false,
-  "publishedAt": "2026-12-20T11:04:34.6616099Z",
-  "notes": "# BondoMod 0.2.61\n\n- Improved local loadout recognition and item reset diagnostics.\n- Removed Instant Suite and the remaining Force Map components.\n- Allowed more time for game detection on busy systems.",
-  "changelogNotes": "# BondoMod 0.2.61\n\n- Improved local loadout recognition and item reset diagnostics.\n- Removed Instant Suite and the remaining Force Map components.\n- Allowed more time for game detection on busy systems.",
+  "publishedAt": "2026-12-21T16:30:38.854Z",
+  "notes": "# BondoMod 0.2.62\n\n- Restore managed game packages and network settings after Rocket League closes.\n- Retry incomplete session cleanup and keep personal proxy settings intact.\n- Refresh local visual settings after kickoffs and trace individual item changes, incomplete observations and recovery across goal replays and kickoffs.\n- Reduce repeated window checks and log bursts on busy systems.\n- Improve crash diagnostics and recovery after repeated crashes.",
+  "changelogNotes": "# BondoMod 0.2.62\n\n- Restore managed game packages and network settings after Rocket League closes.\n- Retry incomplete session cleanup and keep personal proxy settings intact.\n- Refresh local visual settings after kickoffs and trace individual item changes, incomplete observations and recovery across goal replays and kickoffs.\n- Reduce repeated window checks and log bursts on busy systems.\n- Improve crash diagnostics and recovery after repeated crashes.",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.61/bondo-mod-0.2.61-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.61-x64.nsis.7z",
-    "size": 1761262577,
-    "sha256": "5a7221edf3e76bc74f01e24c4f782bba5ac07490d9884d29224319f4151cbbfb"
+    "fileName": "bondo-mod-0.2.62-x64.nsis.7z",
+    "size": 1761380527,
+    "sha256": "ba2594df805190c57b1ab298eac11ba702039493f8d37e941a419cb5acd32f5f",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.62/bondo-mod-0.2.62-x64.nsis.7z"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.61/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
     "size": 117760,
-    "sha256": "d4aff0ca266eb2813239d4dd64e66d270c3b58d71613a8be19b6a78abe8a7ad7"
+    "sha256": "d4aff0ca266eb2813239d4dd64e66d270c3b58d71613a8be19b6a78abe8a7ad7",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.62/BondoMod-Installer.exe"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.61/BondoMod-Setup-0.2.61.exe",
-    "fileName": "BondoMod-Setup-0.2.61.exe",
-    "size": 5340151,
-    "sha256": "55a215b1e1da8d456ebee77a113dad35fa33dcef30bf04703624d89678b7c69e"
+    "fileName": "BondoMod-Setup-0.2.62.exe",
+    "size": 5341005,
+    "sha256": "c803d409aaf1184f9584cec5b2e6f7b3737746b451f89fb0724c57f66f04fca9",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.62/BondoMod-Setup-0.2.62.exe"
   },
-  "signature": "AA058TdcSbHE8AuprrYPVY6GarJ9F58OyZFkcJWvBUSDNi9qg01ZL3yEOTe7S0vwf82OGWX6soB5tNVvOfy2CQ=="
+  "signature": "mVmMAr+3fKXh3AC0f8ynDAe4LhfUPjwWr7AzlhxYANhxJD/85jjIKbG8QvcSXgZbo8MiyPIcA68mK4OJJOzMBg=="
 }
