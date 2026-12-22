@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.62",
-  "minimumVersion": "0.2.62",
+  "version": "0.2.63",
+  "minimumVersion": "0.2.63",
   "required": false,
-  "publishedAt": "2026-12-21T16:30:38.854Z",
-  "notes": "# BondoMod 0.2.62\n\n- Restore managed game packages and network settings after Rocket League closes.\n- Retry incomplete session cleanup and keep personal proxy settings intact.\n- Refresh local visual settings after kickoffs and trace individual item changes, incomplete observations and recovery across goal replays and kickoffs.\n- Reduce repeated window checks and log bursts on busy systems.\n- Improve crash diagnostics and recovery after repeated crashes.",
-  "changelogNotes": "# BondoMod 0.2.62\n\n- Restore managed game packages and network settings after Rocket League closes.\n- Retry incomplete session cleanup and keep personal proxy settings intact.\n- Refresh local visual settings after kickoffs and trace individual item changes, incomplete observations and recovery across goal replays and kickoffs.\n- Reduce repeated window checks and log bursts on busy systems.\n- Improve crash diagnostics and recovery after repeated crashes.",
+  "publishedAt": "2026-12-22T20:05:50.069Z",
+  "notes": "# BondoMod 0.2.63\n\n- Refresh equipped items and custom textures after goals and kickoffs. Improve reset diagnostics across replays.\n- Improve custom decal loading and keep the latest ball texture selection on startup.\n- Add Plugin SDK 2.0 and support for the optional Custom Cars and Rank Changer plugins.\n- Remove the unfinished Half Map option.\n- Improve certificate storage and local service reliability.",
+  "changelogNotes": "# BondoMod 0.2.63\n\n- Refresh equipped items and custom textures after goals and kickoffs. Improve reset diagnostics across replays.\n- Improve custom decal loading and keep the latest ball texture selection on startup.\n- Add Plugin SDK 2.0 and support for the optional Custom Cars and Rank Changer plugins.\n- Remove the unfinished Half Map option.\n- Improve certificate storage and local service reliability.",
   "artifact": {
-    "fileName": "bondo-mod-0.2.62-x64.nsis.7z",
-    "size": 1761380527,
-    "sha256": "ba2594df805190c57b1ab298eac11ba702039493f8d37e941a419cb5acd32f5f",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.62/bondo-mod-0.2.62-x64.nsis.7z"
+    "fileName": "bondo-mod-0.2.63-x64.nsis.7z",
+    "size": 1761358185,
+    "sha256": "39c6c1b172d3338dc7c3dc3eda15d73e8d5383ef90473213de53f79692d1a5ca",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.63/bondo-mod-0.2.63-x64.nsis.7z"
   },
   "installer": {
     "fileName": "BondoMod-Installer.exe",
     "size": 117760,
-    "sha256": "d4aff0ca266eb2813239d4dd64e66d270c3b58d71613a8be19b6a78abe8a7ad7",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.62/BondoMod-Installer.exe"
+    "sha256": "4eddfa9489e0910367f538e6e9584f5aa1c2e3e3abd72aa4256ad07b61f5e97a",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.63/BondoMod-Installer.exe"
   },
   "setup": {
-    "fileName": "BondoMod-Setup-0.2.62.exe",
-    "size": 5341005,
-    "sha256": "c803d409aaf1184f9584cec5b2e6f7b3737746b451f89fb0724c57f66f04fca9",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.62/BondoMod-Setup-0.2.62.exe"
+    "fileName": "BondoMod-Setup-0.2.63.exe",
+    "size": 5345775,
+    "sha256": "d4c8a05a2f279b8d1b30aa8aead5a6830378c6b1e3c95763e5dac033d1a76bb4",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.63/BondoMod-Setup-0.2.63.exe"
   },
-  "signature": "mVmMAr+3fKXh3AC0f8ynDAe4LhfUPjwWr7AzlhxYANhxJD/85jjIKbG8QvcSXgZbo8MiyPIcA68mK4OJJOzMBg=="
+  "signature": "0+VFsrk7DzqOjmQRnl2+bncnJdOY7ubyOwRaySmffs7lRkDOwKHTZmbU9kjCxnc42bxgH46xEO95o6s0Yp6fBA=="
 }
