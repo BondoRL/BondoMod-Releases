@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.63",
-  "minimumVersion": "0.2.63",
+  "version": "0.2.64",
+  "minimumVersion": "0.2.64",
   "required": false,
-  "publishedAt": "2026-12-22T20:05:50.069Z",
-  "notes": "# BondoMod 0.2.63\n\n- Refresh equipped items and custom textures after goals and kickoffs. Improve reset diagnostics across replays.\n- Improve custom decal loading and keep the latest ball texture selection on startup.\n- Add Plugin SDK 2.0 and support for the optional Custom Cars and Rank Changer plugins.\n- Remove the unfinished Half Map option.\n- Improve certificate storage and local service reliability.",
-  "changelogNotes": "# BondoMod 0.2.63\n\n- Refresh equipped items and custom textures after goals and kickoffs. Improve reset diagnostics across replays.\n- Improve custom decal loading and keep the latest ball texture selection on startup.\n- Add Plugin SDK 2.0 and support for the optional Custom Cars and Rank Changer plugins.\n- Remove the unfinished Half Map option.\n- Improve certificate storage and local service reliability.",
+  "publishedAt": "2026-12-28T09:04:47.394Z",
+  "notes": "New Feautres:\r\n\r\n- Custom License Plates with customizable text and colors (Plus)\r\n- Custom Auto GG messages (Plus)\r\n- Improved first-time setup with Steam, Epic Games and Heroic selection\r\n- New Plus badges across the interface\r\n\r\nPerformance:\r\n\r\n- Significantly faster launcher preparation — 59% faster\r\n- Faster game file processing, verification and replacement\r\n\r\nImprovements & Bug Fixes\r\n\r\n- Finally fixed Presets\r\n- Improved item and color stability after goals, replays and kickoffs\r\n- Improved preset loading and compatibility\r\n- Automatic Garage opening when loading a preset\r\n- Fixed unwanted automatic Garage opening\r\n- Fixed custom decals affecting regular decals\r\n- Improved Alpha Boost stability\r\n- Improved original game file recovery\r\n- Automatic cleanup after crashes or forced application shutdown\r\n- Improved restoration of names, name colors, profile pictures and inventory changes\r\n- Improved connection stability and error handling",
+  "changelogNotes": "New Feautres:\r\n\r\n- Custom License Plates with customizable text and colors (Plus)\r\n- Custom Auto GG messages (Plus)\r\n- Improved first-time setup with Steam, Epic Games and Heroic selection\r\n- New Plus badges across the interface\r\n\r\nPerformance:\r\n\r\n- Significantly faster launcher preparation — 59% faster\r\n- Faster game file processing, verification and replacement\r\n\r\nImprovements & Bug Fixes\r\n\r\n- Finally fixed Presets\r\n- Improved item and color stability after goals, replays and kickoffs\r\n- Improved preset loading and compatibility\r\n- Automatic Garage opening when loading a preset\r\n- Fixed unwanted automatic Garage opening\r\n- Fixed custom decals affecting regular decals\r\n- Improved Alpha Boost stability\r\n- Improved original game file recovery\r\n- Automatic cleanup after crashes or forced application shutdown\r\n- Improved restoration of names, name colors, profile pictures and inventory changes\r\n- Improved connection stability and error handling",
   "artifact": {
-    "fileName": "bondo-mod-0.2.63-x64.nsis.7z",
-    "size": 1761358185,
-    "sha256": "39c6c1b172d3338dc7c3dc3eda15d73e8d5383ef90473213de53f79692d1a5ca",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.63/bondo-mod-0.2.63-x64.nsis.7z"
+    "fileName": "bondo-mod-0.2.64-x64.nsis.7z",
+    "size": 1761462568,
+    "sha256": "a6bfb808cd8c4a3568728b63680588dd315205e3b50064eb1ac978737765a953",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.64/bondo-mod-0.2.64-x64.nsis.7z"
   },
   "installer": {
     "fileName": "BondoMod-Installer.exe",
     "size": 117760,
-    "sha256": "4eddfa9489e0910367f538e6e9584f5aa1c2e3e3abd72aa4256ad07b61f5e97a",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.63/BondoMod-Installer.exe"
+    "sha256": "8d7f0eabe2cff0ad350a26fb666cf1534ee7d59872804646f8d96a4eb1e88608",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.64/BondoMod-Installer.exe"
   },
   "setup": {
-    "fileName": "BondoMod-Setup-0.2.63.exe",
-    "size": 5345775,
-    "sha256": "d4c8a05a2f279b8d1b30aa8aead5a6830378c6b1e3c95763e5dac033d1a76bb4",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.63/BondoMod-Setup-0.2.63.exe"
+    "fileName": "BondoMod-Setup-0.2.64.exe",
+    "size": 5346959,
+    "sha256": "fee6444ce3b8979dd19f07f9b02ebff0dc92bc670467c0585c91c44b9dc28105",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.64/BondoMod-Setup-0.2.64.exe"
   },
-  "signature": "0+VFsrk7DzqOjmQRnl2+bncnJdOY7ubyOwRaySmffs7lRkDOwKHTZmbU9kjCxnc42bxgH46xEO95o6s0Yp6fBA=="
+  "signature": "diSwXDoAHkAzfxSc788L4t/B/+lslCpe7aiwzS0nAVUJXw8W66h0bso9e6MieWmQoaA/ANB/K8ZMQ1mDVFUpBw=="
 }
