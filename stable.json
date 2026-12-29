@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.64",
-  "minimumVersion": "0.2.64",
+  "version": "0.2.65",
+  "minimumVersion": "0.2.65",
   "required": false,
-  "publishedAt": "2026-12-28T09:04:47.394Z",
-  "notes": "New Feautres:\r\n\r\n- Custom License Plates with customizable text and colors (Plus)\r\n- Custom Auto GG messages (Plus)\r\n- Improved first-time setup with Steam, Epic Games and Heroic selection\r\n- New Plus badges across the interface\r\n\r\nPerformance:\r\n\r\n- Significantly faster launcher preparation — 59% faster\r\n- Faster game file processing, verification and replacement\r\n\r\nImprovements & Bug Fixes\r\n\r\n- Finally fixed Presets\r\n- Improved item and color stability after goals, replays and kickoffs\r\n- Improved preset loading and compatibility\r\n- Automatic Garage opening when loading a preset\r\n- Fixed unwanted automatic Garage opening\r\n- Fixed custom decals affecting regular decals\r\n- Improved Alpha Boost stability\r\n- Improved original game file recovery\r\n- Automatic cleanup after crashes or forced application shutdown\r\n- Improved restoration of names, name colors, profile pictures and inventory changes\r\n- Improved connection stability and error handling",
-  "changelogNotes": "New Feautres:\r\n\r\n- Custom License Plates with customizable text and colors (Plus)\r\n- Custom Auto GG messages (Plus)\r\n- Improved first-time setup with Steam, Epic Games and Heroic selection\r\n- New Plus badges across the interface\r\n\r\nPerformance:\r\n\r\n- Significantly faster launcher preparation — 59% faster\r\n- Faster game file processing, verification and replacement\r\n\r\nImprovements & Bug Fixes\r\n\r\n- Finally fixed Presets\r\n- Improved item and color stability after goals, replays and kickoffs\r\n- Improved preset loading and compatibility\r\n- Automatic Garage opening when loading a preset\r\n- Fixed unwanted automatic Garage opening\r\n- Fixed custom decals affecting regular decals\r\n- Improved Alpha Boost stability\r\n- Improved original game file recovery\r\n- Automatic cleanup after crashes or forced application shutdown\r\n- Improved restoration of names, name colors, profile pictures and inventory changes\r\n- Improved connection stability and error handling",
+  "publishedAt": "2026-12-29T10:46:45.9402517Z",
+  "notes": "## New features\r\n- The Car menu now has Customization and Effects tabs and remembers your last selection.\r\n- Live Solid, Rainbow and Gradient controls for car and arena colours, including adjustable Rainbow speed.\r\n- Plus members can recolour grass, boost pads, their own trail and goal explosions, and hide their own club tag locally.\r\n- View the full changelog from the update screen.\r\n\r\n## Improvements and fixes\r\n- Expanded translations across the launcher and in-game menu.\r\n- Improved inventory refresh confirmation when removing BondoMod items without restarting Rocket League.\r\n- Improved Item Spawner reconnect handling and launch error messages.\r\n- Updated club tags, goal replay names and profile picture handling.\r\n- Improved saved replay compatibility, session cleanup and Repair BondoMod.\r\n- Automatic error reports now cover up to 90 seconds before and 30 seconds after each detected error.",
+  "changelogNotes": "## New features\r\n- The Car menu now has Customization and Effects tabs and remembers your last selection.\r\n- Live Solid, Rainbow and Gradient controls for car and arena colours, including adjustable Rainbow speed.\r\n- Plus members can recolour grass, boost pads, their own trail and goal explosions, and hide their own club tag locally.\r\n- View the full changelog from the update screen.\r\n\r\n## Improvements and fixes\r\n- Expanded translations across the launcher and in-game menu.\r\n- Improved inventory refresh confirmation when removing BondoMod items without restarting Rocket League.\r\n- Improved Item Spawner reconnect handling and launch error messages.\r\n- Updated club tags, goal replay names and profile picture handling.\r\n- Improved saved replay compatibility, session cleanup and Repair BondoMod.\r\n- Automatic error reports now cover up to 90 seconds before and 30 seconds after each detected error.",
   "artifact": {
-    "fileName": "bondo-mod-0.2.64-x64.nsis.7z",
-    "size": 1761462568,
-    "sha256": "a6bfb808cd8c4a3568728b63680588dd315205e3b50064eb1ac978737765a953",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.64/bondo-mod-0.2.64-x64.nsis.7z"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.65/bondo-mod-0.2.65-x64.nsis.7z",
+    "fileName": "bondo-mod-0.2.65-x64.nsis.7z",
+    "size": 1940412083,
+    "sha256": "7d5220709a3ea296a935544d84cd942d7dbf8669c72af10ddafc2e705d1f23a1"
   },
   "installer": {
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.65/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
     "size": 117760,
-    "sha256": "8d7f0eabe2cff0ad350a26fb666cf1534ee7d59872804646f8d96a4eb1e88608",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.64/BondoMod-Installer.exe"
+    "sha256": "9f65f69abd65e790a36269e83edf687ec1a912022077028425cf297a40114521"
   },
   "setup": {
-    "fileName": "BondoMod-Setup-0.2.64.exe",
-    "size": 5346959,
-    "sha256": "fee6444ce3b8979dd19f07f9b02ebff0dc92bc670467c0585c91c44b9dc28105",
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.64/BondoMod-Setup-0.2.64.exe"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.65/BondoMod-Setup-0.2.65.exe",
+    "fileName": "BondoMod-Setup-0.2.65.exe",
+    "size": 5346951,
+    "sha256": "0bceb910a41b4e129acbc6908779ac7037a7a5ec1bebd9629e80ecf8477c2ca9"
   },
-  "signature": "diSwXDoAHkAzfxSc788L4t/B/+lslCpe7aiwzS0nAVUJXw8W66h0bso9e6MieWmQoaA/ANB/K8ZMQ1mDVFUpBw=="
+  "signature": "4NTQF5uHocbOA8tHI+8tjZCAeZ/LFwSXEcIgfSjou+2qOtWRMqQnHbmNuMGe885YBR4bFJ1ydOsc31jlQZ8yBw=="
 }
