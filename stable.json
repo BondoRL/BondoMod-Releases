@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.65",
-  "minimumVersion": "0.2.65",
+  "version": "0.2.66",
+  "minimumVersion": "0.2.66",
   "required": false,
-  "publishedAt": "2026-12-29T10:46:45.9402517Z",
-  "notes": "## New features\r\n- The Car menu now has Customization and Effects tabs and remembers your last selection.\r\n- Live Solid, Rainbow and Gradient controls for car and arena colours, including adjustable Rainbow speed.\r\n- Plus members can recolour grass, boost pads, their own trail and goal explosions, and hide their own club tag locally.\r\n- View the full changelog from the update screen.\r\n\r\n## Improvements and fixes\r\n- Expanded translations across the launcher and in-game menu.\r\n- Improved inventory refresh confirmation when removing BondoMod items without restarting Rocket League.\r\n- Improved Item Spawner reconnect handling and launch error messages.\r\n- Updated club tags, goal replay names and profile picture handling.\r\n- Improved saved replay compatibility, session cleanup and Repair BondoMod.\r\n- Automatic error reports now cover up to 90 seconds before and 30 seconds after each detected error.",
-  "changelogNotes": "## New features\r\n- The Car menu now has Customization and Effects tabs and remembers your last selection.\r\n- Live Solid, Rainbow and Gradient controls for car and arena colours, including adjustable Rainbow speed.\r\n- Plus members can recolour grass, boost pads, their own trail and goal explosions, and hide their own club tag locally.\r\n- View the full changelog from the update screen.\r\n\r\n## Improvements and fixes\r\n- Expanded translations across the launcher and in-game menu.\r\n- Improved inventory refresh confirmation when removing BondoMod items without restarting Rocket League.\r\n- Improved Item Spawner reconnect handling and launch error messages.\r\n- Updated club tags, goal replay names and profile picture handling.\r\n- Improved saved replay compatibility, session cleanup and Repair BondoMod.\r\n- Automatic error reports now cover up to 90 seconds before and 30 seconds after each detected error.",
+  "publishedAt": "2026-12-30T12:12:05.9733939Z",
+  "notes": "- Several Bug fixes",
+  "changelogNotes": "- Several Bug fixes",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.65/bondo-mod-0.2.65-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.65-x64.nsis.7z",
-    "size": 1940412083,
-    "sha256": "7d5220709a3ea296a935544d84cd942d7dbf8669c72af10ddafc2e705d1f23a1"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.66/bondo-mod-0.2.66-x64.nsis.7z",
+    "fileName": "bondo-mod-0.2.66-x64.nsis.7z",
+    "size": 1940517564,
+    "sha256": "f97388fd027d3e6703ba3fedfdf7b2e28364c007474a5aa49646849a98101ff3"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.65/BondoMod-Installer.exe",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.66/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
     "size": 117760,
-    "sha256": "9f65f69abd65e790a36269e83edf687ec1a912022077028425cf297a40114521"
+    "sha256": "db02ae4330372c7fdcb6ddbcb7f8ff1b227503c1735a6675f5f0cba79fbe84cb"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.65/BondoMod-Setup-0.2.65.exe",
-    "fileName": "BondoMod-Setup-0.2.65.exe",
-    "size": 5346951,
-    "sha256": "0bceb910a41b4e129acbc6908779ac7037a7a5ec1bebd9629e80ecf8477c2ca9"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.66/BondoMod-Setup-0.2.66.exe",
+    "fileName": "BondoMod-Setup-0.2.66.exe",
+    "size": 5347050,
+    "sha256": "df6691cc2f5a3ddb05e6db6d01392ccdde233d12ee92b01dcd671786702a3ce1"
   },
-  "signature": "4NTQF5uHocbOA8tHI+8tjZCAeZ/LFwSXEcIgfSjou+2qOtWRMqQnHbmNuMGe885YBR4bFJ1ydOsc31jlQZ8yBw=="
+  "signature": "w6j3mI//GbcAP/ZWSmhhsEUa8tBKqSaJ/dJhv2H4eRLuRk7K9CXfpnvKlmnstsFOm24SspIsVFVxo8WhKz/mCw=="
 }
