@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.2.66",
-  "minimumVersion": "0.2.66",
+  "version": "0.2.67",
+  "minimumVersion": "0.2.67",
   "required": false,
-  "publishedAt": "2026-12-30T12:12:05.9733939Z",
-  "notes": "- Several Bug fixes",
-  "changelogNotes": "- Several Bug fixes",
+  "publishedAt": "2027-01-01T19:20:57.8002324Z",
+  "notes": "- Improved item stability after goals, demolitions and kickoffs\n- Improved memory management\n- Improved inventory synchronization\n- Improved crash prevention and recovery\n- Improved error diagnostics\n- Several bug fixes",
+  "changelogNotes": "- Improved item stability after goals, demolitions and kickoffs\n- Improved memory management\n- Improved inventory synchronization\n- Improved crash prevention and recovery\n- Improved error diagnostics\n- Several bug fixes",
   "artifact": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.66/bondo-mod-0.2.66-x64.nsis.7z",
-    "fileName": "bondo-mod-0.2.66-x64.nsis.7z",
-    "size": 1940517564,
-    "sha256": "f97388fd027d3e6703ba3fedfdf7b2e28364c007474a5aa49646849a98101ff3"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.67/bondo-mod-0.2.67-x64.nsis.7z",
+    "fileName": "bondo-mod-0.2.67-x64.nsis.7z",
+    "size": 1940565809,
+    "sha256": "c793b2222a5c51effb7e94a0d6a68f00ca8ab817a9b0262e377c1304233f7797"
   },
   "installer": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.66/BondoMod-Installer.exe",
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.67/BondoMod-Installer.exe",
     "fileName": "BondoMod-Installer.exe",
     "size": 117760,
-    "sha256": "db02ae4330372c7fdcb6ddbcb7f8ff1b227503c1735a6675f5f0cba79fbe84cb"
+    "sha256": "fb0169407272c058e4fea29f335f4dad2d3d63d5431e1080d00f8944eafaabcf"
   },
   "setup": {
-    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.66/BondoMod-Setup-0.2.66.exe",
-    "fileName": "BondoMod-Setup-0.2.66.exe",
-    "size": 5347050,
-    "sha256": "df6691cc2f5a3ddb05e6db6d01392ccdde233d12ee92b01dcd671786702a3ce1"
+    "url": "https://github.com/BondoRL/BondoMod-Releases/releases/download/v0.2.67/BondoMod-Setup-0.2.67.exe",
+    "fileName": "BondoMod-Setup-0.2.67.exe",
+    "size": 5347057,
+    "sha256": "41cb3e05f96d9b291cf428bdf8716e3be2e19222f4a02d67934b4304fe21cbd4"
   },
-  "signature": "w6j3mI//GbcAP/ZWSmhhsEUa8tBKqSaJ/dJhv2H4eRLuRk7K9CXfpnvKlmnstsFOm24SspIsVFVxo8WhKz/mCw=="
+  "signature": "htyJ/+zeSeZxxQptqZxwuWwx9cHhsOxc/HRn82IwCY2HTZZAX4hvA3Ko0dXGmKpLKvBv/W0umwPCyo05nweHDA=="
 }
